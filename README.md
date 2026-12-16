@@ -1,8 +1,10 @@
 ## 简介 | Introduction
 
 Thinkpad T470S 黑苹果EFI 系统版本 Ventura
+
 请自行评估风险
 Thinkpad T470s Hackintosh EFI for MacOS Ventura
+
 USE IT AT YOUR OWN RISK.
 
 ## 注意 | Notice
